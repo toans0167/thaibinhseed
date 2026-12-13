@@ -1012,3 +1012,9 @@ body.ld #pg{color:#A85A12}
 .phong.hv .hop{pointer-events:auto;cursor:default}
 :root{--c1:#E2C98F;--c2:#B8661A;--c3:#22361A;--c4:#A85A12;--c5:#6B5A43}
 body.ispl #foot{opacity:0}
+
+.vd3-play{position:absolute;left:50%;top:50%;width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:50%;border:2px solid rgba(224,160,64,.85);background:rgba(46,33,20,.55);cursor:pointer;transition:opacity .4s,transform .4s;z-index:3;padding:0}
+.vd3-play i{position:absolute;left:44px;top:34px;border-style:solid;border-width:22px 0 22px 34px;border-color:transparent transparent transparent #F6EEDC}
+.vd3-play:hover{transform:scale(1.06)}
+.vd3-khung.dang-phat .vd3-play{opacity:0;pointer-events:none}
+.vd3-khung video{cursor:pointer}
